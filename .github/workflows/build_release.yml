@@ -1,0 +1,17 @@
+name: Build and publish app release
+
+on: workflow_dispatch
+
+env:
+  APP_NAME: metadata
+
+jobs:
+  build_and_publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          path: ${{ env.APP_NAME }}
+      - name: Run build
+        run: cd ${{ env.APP_NAME }} && make appstore
