@@ -888,7 +888,7 @@ class MetadataService {
     }
 
     protected function evalGpsAlt($coord) {
-        return ($coord !== '0/0') ? $this->evalRational($coord) : null;
+        return $this->evalRational($coord);
     }
 
     protected function formatGpsAlt($coord, $ref) {
@@ -944,7 +944,8 @@ class MetadataService {
 
     protected function evalRational($val) {
         if (preg_match('/([\-]?)(\d+)([\/])(\d+)/', $val, $matches) !== false) {
-            $val = $this->evalFraction($matches[1], $matches[2], $matches[4]);
+            $den = (int)$matches[4];
+            $val = ($den !== 0) ? $this->evalFraction($matches[1], $matches[2], $den) : null;
         }
 
         return $val;

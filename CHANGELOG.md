@@ -5,6 +5,10 @@
 - Compatibility with Nextcloud 34 and 35
 - Support for PHP 8.5
 
+### Fixed
+- Division by zero error for pictures with MaxApertureValue encoded as 0/0
+  [#128](https://github.com/gino0631/nextcloud-metadata/issues/128)
+
 ## 0.24.0 – 2026-06-14
 ### Added
 - Support for PDF custom properties
