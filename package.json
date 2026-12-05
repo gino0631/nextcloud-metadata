@@ -2,11 +2,19 @@
   "name": "metadata",
   "private": true,
   "type": "module",
-  "scripts": { 
-    "build": "bun build --minify --outdir=./js ./src/tabview.js"
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --mode development"
   },
   "dependencies": {
-    "@nextcloud/files": "^4.0.0",
-    "@nextcloud/router": "^3.1.0"
+    "@nextcloud/axios": "^2.6.0",
+    "@nextcloud/dialogs": "^8.0.0",
+    "@nextcloud/files": "^4.1.1",
+    "@nextcloud/router": "^3.2.0",
+    "@nextcloud/vue": "^9.15.0"
+  },
+  "devDependencies": {
+    "@nextcloud/vite-config": "^2.5.4",
+    "vite": "^7.3.8"
   }
 }

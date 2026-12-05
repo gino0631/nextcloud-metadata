@@ -1,2 +1,4 @@
 .idea
-*.iml
+css
+js
+node_modules
