@@ -99,11 +99,11 @@
     "Metadata" : "Metadata",
     "A plugin for displaying file metadata" : "Plugin untuk menampilkan metadata file",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Plugin yang menampilkan metadata file pada bilah sisi detail file.\n\nLihat [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) untuk tipe file yang didukung dan keterbatasannya.",
-    "Reading metadata …" : "Membaca metadata …",
     "Resolving, click here to view on map …" : "Menentukan lokasi, klik di sini untuk melihat pada peta …",
     "Nominatim service unavailable, click here to view on map" : "Layanan Nominatim tidak tersedia, klik di sini untuk melihat pada peta",
-    "Location" : "Lokasi",
     "Location could not be determined" : "Lokasi tidak dapat ditentukan",
-    "Nominatim service unavailable" : "Layanan Nominatim tidak tersedia"
+    "Nominatim service unavailable" : "Layanan Nominatim tidak tersedia",
+    "Reading metadata …" : "Membaca metadata …",
+    "Location" : "Lokasi"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

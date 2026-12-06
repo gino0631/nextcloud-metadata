@@ -101,11 +101,11 @@ OC.L10N.register(
     "Metadata" : "詮釋資料",
     "A plugin for displaying file metadata" : "用於顯示檔案詮釋資料的外掛程式",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "用來在檔案詳細資訊側邊欄顯示檔案詮釋資料的外掛程式。\n\n檢視 [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) 來看看支援的檔案類型與限制。",
-    "Reading metadata …" : "正在讀取詮釋資料……",
     "Resolving, click here to view on map …" : "正在解析，請點擊此處以在地圖上檢視……",
     "Nominatim service unavailable, click here to view on map" : "Nominatim 服務不可用，請點擊此處以在地圖上檢視",
-    "Location" : "地點",
     "Location could not be determined" : "無法確定地點",
-    "Nominatim service unavailable" : "Nominatim 服務不可用"
+    "Nominatim service unavailable" : "Nominatim 服務不可用",
+    "Reading metadata …" : "正在讀取詮釋資料……",
+    "Location" : "地點"
 },
 "nplurals=1; plural=0;");

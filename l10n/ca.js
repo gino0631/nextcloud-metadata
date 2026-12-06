@@ -99,11 +99,11 @@ OC.L10N.register(
     "Metadata" : "Metadades",
     "A plugin for displaying file metadata" : "Connector per mostrar les metadades d'un fitxer",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Connector que mostra les metadades d'un fitxer a la barra lateral de detalls dels fitxers.\n\nVeure a [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) els tipus de fitxer compatibles i les limitacions.",
-    "Reading metadata …" : "S'estan llegint les metadades…",
     "Resolving, click here to view on map …" : "Resolent, feu clic aquí per veure al mapa …",
     "Nominatim service unavailable, click here to view on map" : "Servei Nominatim no disponible, fer click per veure al mapa",
-    "Location" : "Ubicació",
     "Location could not be determined" : "No es pot determinar la ubicació",
-    "Nominatim service unavailable" : "Servei Nominatim no disponible"
+    "Nominatim service unavailable" : "Servei Nominatim no disponible",
+    "Reading metadata …" : "S'estan llegint les metadades…",
+    "Location" : "Ubicació"
 },
 "nplurals=2; plural=(n != 1);");

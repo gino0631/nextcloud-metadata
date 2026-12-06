@@ -94,11 +94,11 @@ OC.L10N.register(
     "Metadata" : "Metadatos",
     "A plugin for displaying file metadata" : "Un'estensione pro mustrare archìvios metadatos",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Un'estensione chi mustrat archìvios metadatos in s'istanga de is detàllios de is archìvios.\n\nCàstia [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) pro is genias de archìvios suportados e pro is limitatziones.",
-    "Reading metadata …" : "Letura de is metadatos",
     "Resolving, click here to view on map …" : "Risolutzione. Incarca inoghe pro visualizare in sa mapa ...",
     "Nominatim service unavailable, click here to view on map" : "Su servìtziu Nominatim no est a disponimentu, incarca inoghe pro visualizare in sa mapa",
-    "Location" : "Positzione",
     "Location could not be determined" : "No at fatu a determinare sa positzione",
-    "Nominatim service unavailable" : "Su servìtziu Nominatim no est a disponimentu"
+    "Nominatim service unavailable" : "Su servìtziu Nominatim no est a disponimentu",
+    "Reading metadata …" : "Letura de is metadatos",
+    "Location" : "Positzione"
 },
 "nplurals=2; plural=(n != 1);");

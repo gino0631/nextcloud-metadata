@@ -99,11 +99,11 @@
     "Metadata" : "Metaadatok",
     "A plugin for displaying file metadata" : "Bővítmény a fájl-metaadatok megjelenítéséhez",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Bővítmény, amely megjeleníti a fájlok metaadatait a fájlrészletező oldalsávban.\n\nLásd a [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) fájlt a támogatott fájltípusok és korlátozások megtekintéséhez.",
-    "Reading metadata …" : "Metaadatok olvasása…",
     "Resolving, click here to view on map …" : "Meghatározás, kattintson ide a térképen való megtekintéshez…",
     "Nominatim service unavailable, click here to view on map" : "A Nominatim szolgáltatás nem érhető el, kattintson ide a térképen való megjelenítéshez",
-    "Location" : "Hely",
     "Location could not be determined" : "A hely nem határozható meg",
-    "Nominatim service unavailable" : "A Nominatim szolgáltatás nem érhető el"
+    "Nominatim service unavailable" : "A Nominatim szolgáltatás nem érhető el",
+    "Reading metadata …" : "Metaadatok olvasása…",
+    "Location" : "Hely"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

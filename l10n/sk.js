@@ -101,11 +101,11 @@ OC.L10N.register(
     "Metadata" : "Metadáta",
     "A plugin for displaying file metadata" : "Zásuvný modul pre zobrazovanie metadát súboru",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Zásuvný modul, ktorý v postrannom paneli s informáciami o súbore zobrazuje jeho metadáta.\n\nPodporované typy súborov a existujúce obmedzenia nájdete v súbore [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md).",
-    "Reading metadata …" : "Načítavajú sa metadáta …",
     "Resolving, click here to view on map …" : "Rieši sa, kliknutím sem zobrazíte mapu …",
     "Nominatim service unavailable, click here to view on map" : "Služba Nominatim nie je dostupná, kliknutím sem zobrazíte miesto na mape",
-    "Location" : "Umiestnenie",
     "Location could not be determined" : "Nepodarilo sa zistiť umiestnenie",
-    "Nominatim service unavailable" : "Služba Nominatim nie je k dispozícii"
+    "Nominatim service unavailable" : "Služba Nominatim nie je k dispozícii",
+    "Reading metadata …" : "Načítavajú sa metadáta …",
+    "Location" : "Umiestnenie"
 },
 "nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);");

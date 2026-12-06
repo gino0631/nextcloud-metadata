@@ -97,11 +97,11 @@
     "Metadata" : "Metatiedot",
     "A plugin for displaying file metadata" : "Liitännäinen metatietojen näyttämistä varten",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Lisäosa, joka näyttää tiedoston metatiedot sivupalkissa.\n\nKatso tuetut tiedostotyypit ja rajoitukset: [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md).",
-    "Reading metadata …" : "Luetaan metatietoja...",
     "Resolving, click here to view on map …" : "Ratkaistaan, klikkaa tästä näyttääksesi kartalla ...",
     "Nominatim service unavailable, click here to view on map" : "Nominatim-palvelu ei käytettävissä, klikkaa tästä näyttääksesi kartalla",
-    "Location" : "Sijainti",
     "Location could not be determined" : "Sijaintia ei voitu määrittää",
-    "Nominatim service unavailable" : "Nominatim-palvelu ei käytettävissä"
+    "Nominatim service unavailable" : "Nominatim-palvelu ei käytettävissä",
+    "Reading metadata …" : "Luetaan metatietoja...",
+    "Location" : "Sijainti"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

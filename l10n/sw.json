@@ -97,11 +97,11 @@
     "Metadata" : "Metadata",
     "A plugin for displaying file metadata" : "Programu-jalizi ya kuonyesha metadata ya faili",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Programu-jalizi inayoonyesha metadata ya faili kwenye upau wa kando wa maelezo ya faili.\n\nAngalia [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) kwa aina na vikwazo vya faili vinavyotumika.",
-    "Reading metadata …" : "Inasoma metadata...",
     "Resolving, click here to view on map …" : "Inasuluhisha, bofya hapa ili kutazama kwenye ramani…",
     "Nominatim service unavailable, click here to view on map" : "Huduma ya nominatim haipatikani, bofya hapa ili kutazama kwenye ramani",
-    "Location" : "Mahali/eneo",
     "Location could not be determined" : "Mahali hapakuweza kubainishwa",
-    "Nominatim service unavailable" : "Huduma ya nominatim haipatikani"
+    "Nominatim service unavailable" : "Huduma ya nominatim haipatikani",
+    "Reading metadata …" : "Inasoma metadata...",
+    "Location" : "Mahali/eneo"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

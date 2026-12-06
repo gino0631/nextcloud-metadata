@@ -60,9 +60,9 @@ OC.L10N.register(
     "No" : "Non",
     "Metadata" : "Metadatos",
     "A plugin for displaying file metadata" : "Un plugin p'amosar metadatos de ficheros",
-    "Reading metadata …" : "Lleendo los metadatos…",
-    "Location" : "Llocalización",
     "Location could not be determined" : "Nun se pudo determinar la llocalización",
-    "Nominatim service unavailable" : "El serviciu de Nominatim nun ta disponible"
+    "Nominatim service unavailable" : "El serviciu de Nominatim nun ta disponible",
+    "Reading metadata …" : "Lleendo los metadatos…",
+    "Location" : "Llocalización"
 },
 "nplurals=2; plural=(n != 1);");
