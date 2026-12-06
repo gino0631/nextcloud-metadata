@@ -99,11 +99,11 @@
     "Metadata" : "元數據",
     "A plugin for displaying file metadata" : "用於顯示文件元數據的插件",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "一個在文件詳細信息側欄中顯示文件元數據的插件。有關受支持的文件類型和限制，請參見 [自述文件]（https://github.com/gino0631/nextcloud-metadata/blob/master/README.md）。",
-    "Reading metadata …" : "正在讀取元數據 ...",
     "Resolving, click here to view on map …" : "正在解決，請點擊此處在地圖上查看…",
     "Nominatim service unavailable, click here to view on map" : "按名字的服務不可用，請單擊此處在地圖上查看",
-    "Location" : "地點",
     "Location could not be determined" : "無法確定位置",
-    "Nominatim service unavailable" : "按名字服務無法使用"
+    "Nominatim service unavailable" : "按名字服務無法使用",
+    "Reading metadata …" : "正在讀取元數據 ...",
+    "Location" : "地點"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

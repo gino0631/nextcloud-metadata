@@ -99,11 +99,11 @@
     "Metadata" : "فراداده",
     "A plugin for displaying file metadata" : "افزونه‌ای برای نمایش فراداده فایل",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "افزونه‌ای که فراداده فایل را در نوار کناری جزئیات فایل نمایش می‌دهد.",
-    "Reading metadata …" : "در حال خواندن فراداده…",
     "Resolving, click here to view on map …" : "در حال حل، برای مشاهده روی نقشه کلیک کنید…",
     "Nominatim service unavailable, click here to view on map" : "سرویس Nominatim در دسترس نیست، برای مشاهده روی نقشه کلیک کنید",
-    "Location" : "مکان",
     "Location could not be determined" : "مکان قابل تعیین نیست",
-    "Nominatim service unavailable" : "سرویس Nominatim در دسترس نیست"
+    "Nominatim service unavailable" : "سرویس Nominatim در دسترس نیست",
+    "Reading metadata …" : "در حال خواندن فراداده…",
+    "Location" : "مکان"
 },"pluralForm" :"nplurals=2; plural=(n > 1);"
 }

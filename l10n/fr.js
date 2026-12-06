@@ -101,11 +101,11 @@ OC.L10N.register(
     "Metadata" : "Métadonnées",
     "A plugin for displaying file metadata" : "Un plugin pour afficher les fichiers de métadonnées",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Un plugin qui affiche les métadonnées du fichier dans le panneau latéral des détails du fichier. \nVoir le [README] (https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) pour les types de fichiers pris en charge et les limitations.",
-    "Reading metadata …" : "Lecture des métadonnées…",
     "Resolving, click here to view on map …" : "Résolution, cliquez ici pour voir sur la carte…",
     "Nominatim service unavailable, click here to view on map" : "Service Nominatim indisponible, cliquez ici pour voir sur la carte",
-    "Location" : "Emplacement",
     "Location could not be determined" : "Impossible de déterminer la position.",
-    "Nominatim service unavailable" : "Service Nominatim indisponible"
+    "Nominatim service unavailable" : "Service Nominatim indisponible",
+    "Reading metadata …" : "Lecture des métadonnées…",
+    "Location" : "Emplacement"
 },
 "nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;");

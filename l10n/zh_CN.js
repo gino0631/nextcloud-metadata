@@ -101,11 +101,11 @@ OC.L10N.register(
     "Metadata" : "元数据",
     "A plugin for displaying file metadata" : "用于显示文件元数据的插件",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "一个在文件详细信息侧栏中显示文件元数据的插件。\n\n有关受支持的文件类型和限制，请参见 [自述文件](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md)。",
-    "Reading metadata …" : "正在读取元数据…",
     "Resolving, click here to view on map …" : "正在解决，请点击此处在地图上查看…",
     "Nominatim service unavailable, click here to view on map" : "名义上的服务不可用，请单击此处在地图上查看",
-    "Location" : "地点",
     "Location could not be determined" : "无法确定位置",
-    "Nominatim service unavailable" : "具体来说，服务不可用"
+    "Nominatim service unavailable" : "具体来说，服务不可用",
+    "Reading metadata …" : "正在读取元数据…",
+    "Location" : "地点"
 },
 "nplurals=1; plural=0;");

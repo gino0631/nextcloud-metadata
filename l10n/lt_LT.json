@@ -99,11 +99,11 @@
     "Metadata" : "Metaduomenys",
     "A plugin for displaying file metadata" : "Failo metaduomenų atvaizdavimo įskiepis",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Įskiepis, kuris rodo failo metaduomenis failo informacijos šoninėje juostoje.\n\nŽr. [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md), kuriame pateikiami palaikomi failų tipai ir apribojimai.",
-    "Reading metadata …" : "Skaitomi metaduomenys…",
     "Resolving, click here to view on map …" : "Sprendžiama, spustelėkite čia, kad peržiūrėtumėte žemėlapyje…",
     "Nominatim service unavailable, click here to view on map" : "„Nominatim“ paslauga nepasiekiama, spustelėkite čia, norėdami peržiūrėti žemėlapyje",
-    "Location" : "Vieta",
     "Location could not be determined" : "Nepavyko nustatyti vietos",
-    "Nominatim service unavailable" : "„Nominatim“ paslauga nepasiekiama"
+    "Nominatim service unavailable" : "„Nominatim“ paslauga nepasiekiama",
+    "Reading metadata …" : "Skaitomi metaduomenys…",
+    "Location" : "Vieta"
 },"pluralForm" :"nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < 11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? 1 : n % 1 != 0 ? 2: 3);"
 }

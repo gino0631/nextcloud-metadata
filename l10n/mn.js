@@ -101,11 +101,11 @@ OC.L10N.register(
     "Metadata" : "Мета өгөгдөл",
     "A plugin for displaying file metadata" : "Файлын мета өгөгдлийг харуулах залгаас",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Файлын дэлгэрэнгүй мэдээллийн самбарт файлын мета өгөгдлийг харуулдаг залгаас.\n\nДэмжигдэх файлын төрлүүд болон хязгаарлалтуудыг [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md)-г үзнэ үү.",
-    "Reading metadata …" : "Мета өгөгдлийг уншиж байна …",
     "Resolving, click here to view on map …" : "Тодруулж байна, газрын зурагт харахын тулд энд дарна уу …",
     "Nominatim service unavailable, click here to view on map" : "Nominatim үйлчилгээ боломжгүй байна, газрын зурагт харахын тулд энд дарна уу",
-    "Location" : "Байршил",
     "Location could not be determined" : "Байршлыг тодорхойлж чадсангүй",
-    "Nominatim service unavailable" : "Nominatim үйлчилгээ боломжгүй байна"
+    "Nominatim service unavailable" : "Nominatim үйлчилгээ боломжгүй байна",
+    "Reading metadata …" : "Мета өгөгдлийг уншиж байна …",
+    "Location" : "Байршил"
 },
 "nplurals=2; plural=(n != 1);");

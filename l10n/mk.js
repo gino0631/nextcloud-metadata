@@ -99,11 +99,11 @@ OC.L10N.register(
     "Metadata" : "Метаподатоци",
     "A plugin for displaying file metadata" : "Додаток за прикажување на метаподатоци",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Додаток што ги прикажува метаподатоците на датотеката во страничната лента со детали за датотеката.",
-    "Reading metadata …" : "Вчитување на метаподатоци ...",
     "Resolving, click here to view on map …" : "Решавање, кликнете овде за да видите на мапата ...",
     "Nominatim service unavailable, click here to view on map" : "Услугата Nominatim е недостапна, кликнете овде за да ја видите мапата",
-    "Location" : "Локација",
     "Location could not be determined" : "Неможе да се одреди локацијата",
-    "Nominatim service unavailable" : "Услугата Nominatim е недостапна"
+    "Nominatim service unavailable" : "Услугата Nominatim е недостапна",
+    "Reading metadata …" : "Вчитување на метаподатоци ...",
+    "Location" : "Локација"
 },
 "nplurals=2; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : 1;");

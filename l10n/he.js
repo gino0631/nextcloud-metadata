@@ -29,8 +29,8 @@ OC.L10N.register(
     "A plugin for displaying file metadata" : "תוסף להצגת נתוני על של קובץ",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "תוסף שמציג נתוני על של קובץ בסרגל הפירוט הצדי על הקובץ.\n\nניתן לעיין ב־[README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) לצפייה בסוגי הקבצים הנתמכים ובמגבלות.",
     "Nominatim service unavailable, click here to view on map" : "שירות ה־Nominatim אינו זמין, יש ללחוץ כאן כדי לראות על המפה",
-    "Location" : "מיקום",
     "Location could not be determined" : "לא ניתן לאתר את המיקום",
-    "Nominatim service unavailable" : "שירות ה־Nominatim אינו זמין"
+    "Nominatim service unavailable" : "שירות ה־Nominatim אינו זמין",
+    "Location" : "מיקום"
 },
 "nplurals=3; plural=(n == 1 && n % 1 == 0) ? 0 : (n == 2 && n % 1 == 0) ? 1: 2;");

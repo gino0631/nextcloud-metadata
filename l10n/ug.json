@@ -99,11 +99,11 @@
     "Metadata" : "Metadata",
     "A plugin for displaying file metadata" : "ھۆججەت مېتا سانلىق مەلۇماتلىرىنى كۆرسىتىش ئۈچۈن قىستۇرما",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "ھۆججەت تەپسىلاتلىرى يانبالداقتا ھۆججەت مېتا سانلىق مەلۇماتلىرىنى كۆرسىتىدىغان قىستۇرما.\n\nقوللايدىغان ھۆججەت تىپى ۋە چەكلىمىسى ئۈچۈن [README] (https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) نى كۆرۈڭ.",
-    "Reading metadata …" : "مېتا سانلىق مەلۇماتلارنى ئوقۇش…",
     "Resolving, click here to view on map …" : "ھەل قىلىش ، بۇ يەرنى چېكىپ خەرىتىنى كۆرۈڭ…",
     "Nominatim service unavailable, click here to view on map" : "Nominatim مۇلازىمىتىنى ئىشلەتكىلى بولمايدۇ ، بۇ يەرنى چېكىپ خەرىتىنى كۆرۈڭ",
-    "Location" : "ئورنى",
     "Location could not be determined" : "ئورنى ئېنىقلانمىدى",
-    "Nominatim service unavailable" : "Nominatim مۇلازىمىتىنى ئىشلەتكىلى بولمايدۇ"
+    "Nominatim service unavailable" : "Nominatim مۇلازىمىتىنى ئىشلەتكىلى بولمايدۇ",
+    "Reading metadata …" : "مېتا سانلىق مەلۇماتلارنى ئوقۇش…",
+    "Location" : "ئورنى"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

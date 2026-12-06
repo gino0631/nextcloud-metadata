@@ -99,11 +99,11 @@
     "Metadata" : "Metadata",
     "A plugin for displaying file metadata" : "En insticksmodul för visning av filmetadata",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "En insticksmodul som visar filmetadata i sidofältet med filinformation.\n\nI [README-filen](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) finns information om vilka filtyper som stöds och om kända begränsningar.",
-    "Reading metadata …" : "Läser metadata …",
     "Resolving, click here to view on map …" : "Fastställer platsen. Klicka här för att visa den på kartan …",
     "Nominatim service unavailable, click here to view on map" : "Nominatim-tjänsten är inte tillgänglig. Klicka här för att visa platsen på kartan",
-    "Location" : "Plats",
     "Location could not be determined" : "Platsen kunde inte fastställas",
-    "Nominatim service unavailable" : "Nominatim-tjänsten är inte tillgänglig"
+    "Nominatim service unavailable" : "Nominatim-tjänsten är inte tillgänglig",
+    "Reading metadata …" : "Läser metadata …",
+    "Location" : "Plats"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
