@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## 0.25.0 – 2026-12-06
 ### Added
 - Compatibility with Nextcloud 34 and 35
 - Support for PHP 8.5
