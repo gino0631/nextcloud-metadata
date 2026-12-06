@@ -10,11 +10,14 @@ init:
 build-js:
 	npm run build
 
-bundle:
+appstore: clean init build-js
 	mkdir -p $(artifact_dir)
 	cd .. && tar -czf $(artifact_dir)/$(app_name).tar.gz \
+	--exclude="$(app_name)/build" \
 	--exclude="$(app_name)/node_modules" \
+	--exclude="$(app_name)/src" \
 	--exclude="$(app_name)/tests" \
+	--exclude="$(app_name)/Makefile" \
+	--exclude="$(app_name)/*.js" \
+	--exclude="$(app_name)/*.json" \
 	$(app_name)
-
-appstore: clean init build-js bundle
