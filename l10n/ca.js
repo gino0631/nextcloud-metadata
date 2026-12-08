@@ -26,6 +26,7 @@ OC.L10N.register(
     "Audio sample rate" : "Freqüència de mostratge de l'àudio",
     "%s kHz" : "%s kHz",
     "Audio sample size" : "Mida de la mostra d'àudio",
+    "Audio bit rate" : "Taxa de bits de l'àudio",
     "Album" : "Àlbum",
     "Track #" : "Pista #",
     "Year" : "Any",
