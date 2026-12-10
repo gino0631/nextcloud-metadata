@@ -15,6 +15,7 @@ OC.L10N.register(
     "Comment" : "Comment",
     "Headline" : "Headline",
     "Description" : "ລາຍລະອຽດ",
+    "Rating" : "ການໃຫ້ຄະແນນ",
     "People" : "ບຸກຄົນ",
     "Tags" : "ປ້າຍກຳກັບ",
     "Instructions" : "Instructions",

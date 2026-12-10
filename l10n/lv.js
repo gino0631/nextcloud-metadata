@@ -2,6 +2,7 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Amats",
+    "Length" : "Garums",
     "Copyright" : "Autortiesības",
     "Year" : "Gads",
     "Date" : "Datums",

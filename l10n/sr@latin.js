@@ -2,9 +2,11 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Naslov",
+    "Length" : "Dužina",
     "Date" : "Date",
     "Comment" : "Komentar",
     "Description" : "Opis",
+    "Rating" : "Po oceni",
     "Tags" : "Oznake",
     "Credits" : "Zasluge",
     "Unknown" : "Nepoznato",

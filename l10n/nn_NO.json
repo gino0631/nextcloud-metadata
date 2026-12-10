@@ -1,9 +1,11 @@
 { "translations": {
     "Title" : "Tittel",
+    "Length" : "Lengd",
     "Year" : "År",
     "Date" : "Date",
     "Comment" : "Kommentér",
     "Description" : "Skildring",
+    "Rating" : "Vurdering",
     "People" : "Folk",
     "Tags" : "Emneord",
     "Created" : "Lagd",
@@ -11,6 +13,8 @@
     "Unknown" : "Ukjend",
     "Average" : "Gjennomsnitt",
     "Other" : "Anna",
+    "Yes" : "Ja",
+    "No" : "Nei",
     "Location" : "Stad"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

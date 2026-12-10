@@ -2,6 +2,7 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Titolo",
+    "Length" : "Longo",
     "Copyright" : "Kopirajto",
     "Date" : "Date",
     "Comment" : "Komento",
@@ -15,6 +16,7 @@ OC.L10N.register(
     "Modified" : "Modifita",
     "Manual" : "Permane",
     "Unknown" : "Nekonata",
+    "Average" : "Mezumo",
     "Other" : "Alia",
     "Yes" : "Jes",
     "No" : "Ne",

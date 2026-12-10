@@ -1,5 +1,6 @@
 { "translations": {
     "Title" : "Titolo",
+    "Length" : "Longo",
     "Copyright" : "Kopirajto",
     "Date" : "Date",
     "Comment" : "Komento",
@@ -13,6 +14,7 @@
     "Modified" : "Modifita",
     "Manual" : "Permane",
     "Unknown" : "Nekonata",
+    "Average" : "Mezumo",
     "Other" : "Alia",
     "Yes" : "Jes",
     "No" : "Ne",
