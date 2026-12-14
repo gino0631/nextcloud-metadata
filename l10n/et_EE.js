@@ -75,6 +75,7 @@ OC.L10N.register(
     "Normal program" : "Tavaprogramm",
     "Aperture priority" : "Ava prioriteet",
     "Shutter priority" : "Ava prioriteet",
+    "Action program" : "Kaamera valmisprogramm",
     "Portrait mode" : "Püstvaade",
     "Landscape mode" : "Rõhtvaade",
     "Auto exposure" : "Automaatne säritus",
