@@ -94,6 +94,8 @@ OC.L10N.register(
     "red-eye" : "ojo rojo",
     "strobe return" : "retroceso de destello",
     "H.264 - MPEG-4 AVC (part 10)" : "H.264 - MPEG-4 AVC (parte 10)",
+    "Yes" : "Sí",
+    "No" : "No",
     "Metadata" : "Metadatos",
     "A plugin for displaying file metadata" : "Un complemento para mostrar metadatos de archivos",
     "A plugin which displays file metadata in the file details sidebar.\n\nSee the [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) for the supported file types and limitations." : "Un complemento que muestra metadatos de archivos en la barra lateral de detalles de archivos.\n      \n      Consulta el [README](https://github.com/gino0631/nextcloud-metadata/blob/master/README.md) para ver los tipos de archivos compatibles y las limitaciones.",

@@ -1,5 +1,6 @@
 { "translations": {
     "Title" : "Teitl",
+    "Length" : "Hyd",
     "Year" : "Blwyddyn",
     "Date" : "Date",
     "Comment" : "Sylw",
@@ -11,6 +12,7 @@
     "Modified" : "Addaswyd",
     "Manual" : "Â Llaw",
     "Unknown" : "Anhysbys",
+    "Average" : "Cyfartaledd",
     "Other" : "Arall",
     "Yes" : "Ie",
     "No" : "Na",

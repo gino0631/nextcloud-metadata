@@ -1,5 +1,6 @@
 { "translations": {
     "Title" : "Titulli",
+    "Length" : "Gjatësia",
     "Copyright" : "Të drejta kopjimi",
     "Date" : "Data",
     "Comment" : "Koment",
@@ -15,6 +16,7 @@
     "Pattern" : "Strukturë",
     "Other" : "Tjetër",
     "Yes" : "Po",
+    "No" : "Jo",
     "Location" : "Vendndodhje"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

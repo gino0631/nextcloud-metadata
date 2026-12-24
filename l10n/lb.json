@@ -1,5 +1,6 @@
 { "translations": {
     "Title" : "Titel",
+    "Length" : "Längt",
     "Date" : "Date",
     "Comment" : "Kommentar",
     "Description" : "Beschreiwung",
@@ -9,6 +10,7 @@
     "Modified" : "Geännert",
     "Application" : "Applikatioun",
     "Unknown" : "Onbekannt",
+    "Average" : "Duerchschnëtt",
     "Other" : "Aner",
     "Yes" : "Jo",
     "No" : "Nee",

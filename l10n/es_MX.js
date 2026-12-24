@@ -2,6 +2,7 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Título",
+    "Length" : "Longitud",
     "Author" : "Autor",
     "Copyright" : "Derechos de autor",
     "Album" : "Álbum",
@@ -23,6 +24,8 @@ OC.L10N.register(
     "Average" : "Promedio",
     "Pattern" : "Patrón",
     "Other" : "Otro",
+    "Yes" : "Sí",
+    "No" : "No",
     "Location" : "Ubicación"
 },
 "nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;");

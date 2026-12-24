@@ -16,6 +16,7 @@ OC.L10N.register(
     "GPS coordinates" : "GPS-каардынаты",
     "Headline" : "Загаловак",
     "Description" : "Апісанне",
+    "Rating" : "Ацэнка",
     "People" : "Людзі",
     "Tags" : "Тэгі",
     "Keywords" : "Ключавыя словы",

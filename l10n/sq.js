@@ -2,6 +2,7 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Titulli",
+    "Length" : "Gjatësia",
     "Copyright" : "Të drejta kopjimi",
     "Date" : "Data",
     "Comment" : "Koment",
@@ -17,6 +18,7 @@ OC.L10N.register(
     "Pattern" : "Strukturë",
     "Other" : "Tjetër",
     "Yes" : "Po",
+    "No" : "Jo",
     "Location" : "Vendndodhje"
 },
 "nplurals=2; plural=(n != 1);");

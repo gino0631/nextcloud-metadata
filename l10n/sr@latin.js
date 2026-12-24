@@ -9,6 +9,7 @@ OC.L10N.register(
     "Rating" : "Po oceni",
     "Tags" : "Oznake",
     "Credits" : "Zasluge",
+    "Modified" : "Izmenjeno",
     "Unknown" : "Nepoznato",
     "Average" : "Prosečno",
     "Other" : "Ostali",

@@ -2,6 +2,7 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Titel",
+    "Length" : "Längt",
     "Date" : "Date",
     "Comment" : "Kommentar",
     "Description" : "Beschreiwung",
@@ -11,6 +12,7 @@ OC.L10N.register(
     "Modified" : "Geännert",
     "Application" : "Applikatioun",
     "Unknown" : "Onbekannt",
+    "Average" : "Duerchschnëtt",
     "Other" : "Aner",
     "Yes" : "Jo",
     "No" : "Nee",

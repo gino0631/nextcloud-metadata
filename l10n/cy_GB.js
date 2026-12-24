@@ -2,6 +2,7 @@ OC.L10N.register(
     "metadata",
     {
     "Title" : "Teitl",
+    "Length" : "Hyd",
     "Year" : "Blwyddyn",
     "Date" : "Date",
     "Comment" : "Sylw",
@@ -13,6 +14,7 @@ OC.L10N.register(
     "Modified" : "Addaswyd",
     "Manual" : "Â Llaw",
     "Unknown" : "Anhysbys",
+    "Average" : "Cyfartaledd",
     "Other" : "Arall",
     "Yes" : "Ie",
     "No" : "Na",
