@@ -25,6 +25,7 @@ OC.L10N.register(
     "Modified" : "Thay đổi",
     "Manual" : "Thủ công",
     "Unknown" : "Không xác định",
+    "Average" : "Trung bình",
     "Other" : "Khác",
     "Yes" : "Có",
     "No" : "Không",

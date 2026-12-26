@@ -13,6 +13,7 @@ OC.L10N.register(
     "Tags" : "แท็ก",
     "Modified" : "แก้ไขเมื่อ",
     "Unknown" : "ไม่ทราบ",
+    "Average" : "ค่าเฉลี่ย",
     "Other" : "อื่น ๆ",
     "Yes" : "ใช่",
     "No" : "ไม่ตกลง",

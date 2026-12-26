@@ -64,6 +64,7 @@ OC.L10N.register(
     "Auto exposure" : "자동 노출",
     "Manual exposure" : "수동 노출",
     "Unknown" : "알 수 없음",
+    "Average" : "평균",
     "Pattern" : "패턴",
     "Other" : "기타",
     "Flash" : "플래시",
