@@ -1,7 +1,7 @@
 OC.L10N.register(
     "metadata",
     {
-    "No metadata found." : "No s'han trobat metades.",
+    "No metadata found." : "No s'han trobat metadades.",
     "Unsupported MIME type \"%s\"." : "Tipus MIME \"%s\" no compatible.",
     "EXIF support is missing; you might need to install an appropriate package for your system." : "Suport EXIF no disponible; potser haureu d’instal·lar un paquet adequat per al vostre sistema.",
     "Title" : "Títol",
