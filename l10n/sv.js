@@ -40,7 +40,7 @@ OC.L10N.register(
     "Headline" : "Rubrik",
     "Description" : "Beskrivning",
     "Rating" : "Betyg",
-    "Description writer" : "Beskrivningens författare",
+    "Description writer" : "Den som skrivit beskrivningen",
     "People" : "Personer",
     "Tags" : "Taggar",
     "Keywords" : "Nyckelord",
